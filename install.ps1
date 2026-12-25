@@ -92,7 +92,7 @@ try {
         [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
         (New-Object Net.WebClient).DownloadFile('https://mediafilez.forgecdn.net/files/10421/160/ftb-evolution-2-russian-neoforge-26.1.2-1.9.0.jar',$jar)
     }
-    if ((Get-FileHash -LiteralPath $jar -Algorithm SHA256).Hash -ne 'cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51') { throw 'Неверный файл перевода 1.9.0.' }
+    if ([BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash([IO.File]::ReadAllBytes($jar))).Replace('-','') -ne 'cc718512d896c713b23ad01104b4f7f4409a7d61ded3de46ceae7ff2534e1a51') { throw 'Неверный файл перевода 1.9.0.' }
     $source = [IO.Compression.ZipFile]::OpenRead($jar)
     try {
         $translations = $json.DeserializeObject((Read-EntryText ($source.GetEntry('ftbevo2ru/quests.json'))))
