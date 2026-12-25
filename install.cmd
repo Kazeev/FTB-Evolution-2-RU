@@ -16,9 +16,9 @@ if not defined runner (
 echo FTB Evolution 2 RU
 echo 1. Игрок — квесты и ресурспак
 echo 2. Сервер — только квесты
+set "mode="
 choice /C 12 /N /M "Выберите 1 или 2 "
 if errorlevel 3 goto fail
-set "mode="
 if errorlevel 2 set "mode=--server"
 set "folder=."
 if not exist "config\ftbquests\quests\lang\en_us" (
