@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title">
+<title id="title">FTB Evolution 2 • Русская локализация</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".5"><stop stop-color="#091629"/><stop offset=".6" stop-color="#132941"/><stop offset="1" stop-color="#135663"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#5afbdc" stop-opacity=".45"/><stop offset="1" stop-color="#5afbdc" stop-opacity="0"/></radialGradient>
+<path id="tree" d="M0 0h12v-17h-4v-8h-4v-8h-4v-8h-4v8h-4v8h-4v8h-4V0z"/>
+<path id="spark" d="M-3-12h6v9h9v6H3v9h-6V3h-9v-6h9z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h1200v316H0z"/>
+<circle cx="948" cy="140" r="225" fill="url(#light)"/>
+<g fill="#b3f5ff" opacity=".42"><rect x="79" y="22" width="1" height="1"/><rect x="356" y="63" width="2" height="2"/><rect x="633" y="5" width="3" height="3"/><rect x="910" y="29" width="1" height="1"/><rect x="1187" y="135" width="2" height="2"/><rect x="274" y="142" width="3" height="3"/><rect x="551" y="50" width="1" height="1"/><rect x="828" y="40" width="2" height="2"/><rect x="1105" y="112" width="3" height="3"/><rect x="192" y="85" width="1" height="1"/><rect x="469" y="140" width="2" height="2"/><rect x="746" y="96" width="3" height="3"/><rect x="1023" y="134" width="1" height="1"/><rect x="110" y="73" width="2" height="2"/><rect x="387" y="94" width="3" height="3"/><rect x="664" y="16" width="1" height="1"/><rect x="941" y="20" width="2" height="2"/><rect x="28" y="106" width="3" height="3"/><rect x="305" y="93" width="1" height="1"/><rect x="582" y="162" width="2" height="2"/><rect x="859" y="132" width="3" height="3"/><rect x="1136" y="3" width="1" height="1"/><rect x="223" y="137" width="2" height="2"/><rect x="500" y="172" width="3" height="3"/><rect x="777" y="108" width="1" height="1"/><rect x="1054" y="126" width="2" height="2"/><rect x="141" y="45" width="3" height="3"/><rect x="418" y="46" width="1" height="1"/><rect x="695" y="129" width="2" height="2"/><rect x="972" y="113" width="3" height="3"/><rect x="59" y="179" width="1" height="1"/><rect x="336" y="146" width="2" height="2"/><rect x="613" y="14" width="3" height="3"/><rect x="890" y="145" width="1" height="1"/><rect x="1167" y="177" width="2" height="2"/><rect x="254" y="110" width="3" height="3"/><rect x="531" y="125" width="1" height="1"/><rect x="808" y="41" width="2" height="2"/><rect x="1085" y="39" width="3" height="3"/><rect x="172" y="119" width="1" height="1"/><rect x="449" y="100" width="2" height="2"/><rect x="726" y="163" width="3" height="3"/><rect x="1003" y="127" width="1" height="1"/></g>
+<path fill="#154052" d="M0 277h380v-12h190v-12h72v-23h40v-28h28v-22h35v24h29v22h72v-23h195v-29h29v-25h32v-21h32v30h26v18h40v140H0z"/>
+<g fill="#0e2a3b"><path d="M0 263h115v17h390v-9h119v-13h74v-12h74v16h287v-16h51v-21h90v91H0z"/>
+<use href="#tree" transform="translate(668 262) scale(1)"/><use href="#tree" transform="translate(701 262) scale(1.5)"/><use href="#tree" transform="translate(729 262) scale(2)"/><use href="#tree" transform="translate(1092 232) scale(1.25)"/><use href="#tree" transform="translate(1130 232) scale(1.75)"/><use href="#tree" transform="translate(1162 232) scale(1)"/><use href="#tree" transform="translate(1186 232) scale(1.5)"/></g>
+<path fill="#091827" d="M0 288h190v9h376v-8h126v-10h106v-10h225v12h76v-12h58v-12h43v59H0z"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="700">
+<text x="62" y="74" font-size="19" letter-spacing="4" fill="#7ef5d4">MINECRAFT  /  NEOFORGE</text>
+<text x="58" y="162" font-size="79" fill="#f4fbff">FTB Evolution 2</text>
+<text x="62" y="223" font-size="37" fill="#91ffdd">Русская локализация</text></g>
+<g transform="translate(941 176)">
+<path fill="#061426" d="M-146 13l46-42L0-9l100-20 46 42v26L0 94l-146-55z"/>
+<path fill="#24819a" d="M-140 16l140 44 140-44v16L0 84l-140-52z"/>
+<path fill="#fff3cc" d="M-139 9l41-40L0-7l98-24 41 40L0 58z"/>
+<path fill="#dbc392" d="M0-7l98-24 41 40L0 58z"/>
+<path fill="none" stroke="#ad865c" stroke-width="5" d="M-100-10l67 18m-85-5l84 23M100-10L33 8m85-5L34 26"/>
+<path fill="#093647" d="M0-150l54 61L0-15l-54-74z"/>
+<path fill="#70ffe3" d="M0-141l46 53L0-26l-46-62z"/>
+<path fill="#ecfff9" d="M0-141l-46 53h29z"/>
+<path fill="#17b99f" d="M0-26l46-62H17z"/>
+<path fill="#2694af" d="M0-26l-46-62h29z"/>
+<path fill="#39d6c9" d="M0-141l46 53H17z"/>
+<g fill="#afffe9"><use href="#spark" x="-84" y="-94"/><use href="#spark" x="73" y="-61"/><use href="#spark" transform="translate(100 -133) scale(.6)"/></g>
+</g></svg>
